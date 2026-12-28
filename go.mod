@@ -2,7 +2,7 @@ module github.com/arquivei/elasticutil
 
 go 1.27
 
-toolchain go1.27.4
+toolchain go1.27.5
 
 require (
 	github.com/arquivei/foundationkit v0.14.2
